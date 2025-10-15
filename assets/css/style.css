@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    list-style-type: none;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+.heading{
+    font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 36px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+        color: #808080;
+        padding: 20px;
+}
+.tabs-container {
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0px 11px 44px -10px #00000040;
+    max-width: 540px;
+}
+
+.tabs-header {
+    display: flex;
+    border-bottom: 1px solid gray;
+}
+
+.tab-button {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 15px 25px;
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+    font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #808080;
+}
+
+.tab-button.active {
+    color: black;
+    border-bottom: 2px solid #007bff;
+
+}
+
+.tab-content {
+    padding: 20px;
+    font-size: 14px;
+    color: #808080;
+    line-height: 1.6;
+    display: none;
+    font-family: "Inter", sans-serif;
+        font-weight: 300;
+        font-style: Regular;
+        font-size: 16px;
+        line-height: 150%;
+        letter-spacing: 0%;
+}
